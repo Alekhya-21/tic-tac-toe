@@ -16,9 +16,9 @@ Players take turns choosing positions 1–9.
 The first player to align 3 marks in a row, column, or diagonal wins.
 If all positions are filled and no player wins, the game ends in a draw.
 
-📚 Concepts Practiced
-Loops
-Conditional statements
-Functions
-Vectors / Lists
+📚 Concepts Practiced-
+Loops,
+Conditional statements,
+Functions,
+Vectors / Lists,
 Basic game logic
